@@ -1,1 +1,1 @@
-Welcome to the GRO400H26-Saltimbanques wiki!
+Bienvenu au GRO400H26-Saltimbanques wiki!
