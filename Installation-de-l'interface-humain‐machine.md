@@ -16,6 +16,7 @@ Ce HMI travaille en temps-réel sur votre ordinateur. Cela permet de réduire la
 ***
 Pour installer l'application, visitez le site internet de "inductive automations" et suivez les étapes pour installer l'application designer de ignition.
 Dès que tout est installé, ouvrez un nouveau projet dans le designer et APRÈS avoir installé et activé les différents modules, importez le fichier du projet offert sur le github. NOTE: Certaines fonctionnalitées ne sont pas importé avec ce fichier, nous allons donc expliquer le fonctionnement pour que vous soyez en mesure de mettre sur votre projet ces dernières.
+<img width="1121" height="205" alt="image" src="https://github.com/user-attachments/assets/28b4ac52-596b-4030-bcb5-a475ffb6b602" />
 
 ***
 ### Installation des différents modules
