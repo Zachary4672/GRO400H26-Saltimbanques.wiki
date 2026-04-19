@@ -99,3 +99,8 @@ Après calibration
 Le model de reconnaissance utilisé dans le projet est **jelly_bean1.pt**
 
 Ce model permet d'identifier des Jelly Bean de différente couleurs
+
+### Exemple de détection
+<img width="556" height="417" alt="image" src="https://github.com/user-attachments/assets/51863be8-b526-49c1-bf84-83804a73b425" />
+
+Pour modifier ou entrainer un autre model, voir https://docs.ultralytics.com/modes/train/
