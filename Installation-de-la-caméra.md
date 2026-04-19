@@ -1,6 +1,6 @@
 
 ***
-### Structure du dossier Camera:  
+# Structure du dossier Camera:  
 
 ***
 
@@ -24,7 +24,7 @@
 
 ***
 
-### Initialisation de la caméra
+# Initialisation de la caméra
 
 ***
 
@@ -41,4 +41,61 @@ Selon le système d'exploitation (Windows ou Linux) changez l'argument du backen
 
 ***
 
-### Calibration
+# Calibration
+***
+
+La calibration doit être fait lors de la première utilisation de la caméra ou lorsque la caméra est changée.
+
+Cette étape consiste à prendre en photo un échiquier pour permettre à OpenCV de calculer une matrice de facteur de déformation et de distance pour contrer l'effet "fish-eye" de la lentille. Cet effet vient fausser les mesure de position que la caméra permet d'obtenir, en particulier dans les coins où l'effet est plus important
+
+**capture_calibration.py** est seulement un programme permettant la sauvegarde d'image sous forme : calib_{i}.jpg
+
+Les images sont ensuite utilisées par **calibration.py**. 
+
+À noter que n'importe quel plateau quadrillé peut être utilisé, mais les dimension doivent être modifier pour que la fonction `cv2.findChessboardCorners` puisse le détecter. Les dimensions correspondent au nombre de case -1.
+
+`# Dimmension du plateau quadrillé`
+
+`lar =7` //valeur à modifier
+
+`haut= 7` //valeur à modifier
+
+`chessboard_size = (lar,haut)`
+
+
+### Détection des cases
+
+<img width="291" height="327" alt="image" src="https://github.com/user-attachments/assets/06b31048-22c0-4e27-ba82-0ac46f8841e2" />
+
+
+
+
+Les fichier enregistré sont :
+
+
+`np.save("Camera/K.npy", K)`
+
+`np.save("Camera/dist.npy", dist)`
+
+Faire attention à changer le nom des fichier si la calibration doit être refait plusieurs fois pour ne pas écraser les anciens.
+
+###  Exemple de calibration
+
+Avant calibration
+
+<img width="471" height="353" alt="image" src="https://github.com/user-attachments/assets/3fb55d46-c131-4fea-9663-465b859f8318" />
+
+
+Après calibration 
+
+<img width="471" height="353" alt="image" src="https://github.com/user-attachments/assets/a57cc19e-5289-4daf-8df2-7c109ea2c052" />
+
+
+***
+
+# Model de reconnaissance
+
+***
+Le model de reconnaissance utilisé dans le projet est **jelly_bean1.pt**
+
+Ce model permet d'identifier des Jelly Bean de différente couleurs
